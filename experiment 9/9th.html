@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University - Student Portal | Intuitive & Accessible</title>
+    <meta name="description" content="Official Student Portal of Chitkara University - Intuitive, Consistent and Easy to Navigate">
+    <link rel="icon" href="https://www.chitkara.edu.in/favicon.ico">
+</head>
+<body>
+<header>
+    <center>
+        <h1>CHITKARA UNIVERSITY</h1>
+        <h2>Student Portal - B.E. CSE Department</h2>
+        <p><strong>Intuitive | Consistent | Easy to Navigate | Accessible</strong></p>
+    </center>
+    <hr>
+</header>
+
+
+<nav>
+    <center>
+        <h3>Main Navigation</h3>
+        <a href="#dashboard">Dashboard</a> |
+        <a href="#academics">Academics</a> |
+        <a href="#courses">My Courses</a> |
+        <a href="#registration">Registration</a> |
+        <a href="#feedback">Feedback</a> |
+        <a href="#contact">Contact Us</a>
+    </center>
+    <hr>
+</nav>
+
+<main>
+
+
+    <section id="dashboard">
+        <h2>1. Student Dashboard</h2>
+        <h3>Welcome Back, Student!</h3>
+        <p>This portal is designed following <strong>Apple Human Interface Guidelines</strong> and <strong>Mozilla Accessibility Standards</strong>. It is intuitive, consistent, and easy to navigate.</p>
+        
+        <table border="1" cellpadding="10" cellspacing="0" width="100%">
+            <tr>
+                <th>Quick Links</th>
+                <th>Description</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td>View Attendance</td>
+                <td>Check your attendance for all subjects</td>
+                <td><button type="button">View Now</button></td>
+            </tr>
+            <tr>
+                <td>Download Result</td>
+                <td>Previous semester marksheet</td>
+                <td><button type="button">Download</button></td>
+            </tr>
+            <tr>
+                <td>Fee Payment</td>
+                <td>Pay semester fees online</td>
+                <td><button type="button">Pay Now</button></td>
+            </tr>
+        </table>
+    </section>
+    <hr>
+
+    
+    <section id="academics">
+        <h2>2. Academic Information</h2>
+        
+        <article>
+            <h3>Current Semester - 3rd Sem</h3>
+            <ul>
+                <li><strong>Course:</strong> B.E. CSE - Web Technologies</li>
+                <li><strong>Batch:</strong> 2025-2029</li>
+                <li><strong>Roll No:</strong> 2210990XXX</li>
+            </ul>
+        </article>
+
+        <article>
+            <h3>Important Announcements</h3>
+            <!-- FEEDBACK MESSAGES - Success, Warning, Info -->
+            <p><strong>[SUCCESS MESSAGE]:</strong> Your registration for 3rd Sem is successful!</p>
+            <p><strong>[INFO MESSAGE]:</strong> Web Technologies Lab - Exp 17-18 submission due on 30th Nov 2025.</p>
+            <p><strong>[WARNING MESSAGE]:</strong> Please complete your fee payment before 15th Dec 2025.</p>
+            <p><strong>[ERROR MESSAGE - EXAMPLE]:</strong> Invalid login attempt. Please check your password.</p>
+        </article>
+    </section>
+    <hr>
+
+    
+    <section id="courses">
+        <h2>3. My Courses</h2>
+        <h3>Enrolled Courses - 3rd Semester</h3>
+        <table border="1" cellpadding="8" cellspacing="0" width="100%">
+            <tr>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Faculty</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>CS-301</td>
+                <td>Web Technologies (CO3)</td>
+                <td>CSE Department</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>CS-302</td>
+                <td>Data Structures</td>
+                <td>CSE Department</td>
+                <td>Active</td>
+            </tr>
+            <tr>
+                <td>CS-303</td>
+                <td>DBMS</td>
+                <td>CSE Department</td>
+                <td>Active</td>
+            </tr>
+        </table>
+        <br>
+        <button type="button">View All Courses</button>
+        <button type="button">Download Syllabus</button>
+    </section>
+    <hr>
+
+    
+    <section id="registration">
+        <h2>4. Quick Registration Form</h2>
+        <h3>Student Helpdesk Registration</h3>
+        <p>Fill this form for any query. This form follows UI/UX principles - clear labels, intuitive flow, and accessible inputs.</p>
+        
+        <form>
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <label for="name">Full Name: *</label><br>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required size="40"><br><br>
+
+                <label for="email">College Email: *</label><br>
+                <input type="email" id="email" name="email" placeholder="name@chitkara.edu.in" required size="40"><br><br>
+
+                <label for="roll">Roll Number: *</label><br>
+                <input type="text" id="roll" name="roll" placeholder="2210990XXX" required size="40"><br><br>
+
+                <label for="dept">Department: *</label><br>
+                <select id="dept" name="dept" required>
+                    <option value="">-- Select Department --</option>
+                    <option value="CSE">B.E. CSE</option>
+                    <option value="AI">CSE - AI/ML</option>
+                    <option value="BCA">BCA</option>
+                    <option value="ECE">ECE</option>
+                </select><br><br>
+
+                <label>Query Type: *</label><br>
+                <input type="radio" id="academic" name="query" value="Academic" required>
+                <label for="academic">Academic</label>
+                <input type="radio" id="hostel" name="query" value="Hostel">
+                <label for="hostel">Hostel</label>
+                <input type="radio" id="fees" name="query" value="Fees">
+                <label for="fees">Fees</label><br><br>
+
+            </fieldset>
+
+            <br>
+            <fieldset>
+                <legend>Your Message</legend>
+                <label for="subject">Subject: *</label><br>
+                <input type="text" id="subject" name="subject" placeholder="Brief subject of your query" required size="40"><br><br>
+
+                <label for="message">Detailed Message: *</label><br>
+                <textarea id="message" name="message" rows="4" cols="50" placeholder="Describe your issue in detail..." required></textarea><br><br>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree that information provided is correct</label><br><br>
+            </fieldset>
+
+            <br>
+    
+            <button type="submit">Submit Query</button>
+            <button type="reset">Reset Form</button>
+            <button type="button">Cancel</button>
+
+            
+            <p><em>Note: After submitting, you will get a confirmation message here. This is as per UI/UX feedback principle.</em></p>
+        </form>
+    </section>
+    <hr>
+
+    
+    <section id="feedback">
+        <h2>5. User Feedback & Messages</h2>
+        <h3>How our UI/UX follows Best Principles</h3>
+        <ul>
+            <li><strong>Intuitive:</strong> Navigation menu is at top, easy to find</li>
+            <li><strong>Consistent:</strong> Same header, button style on all sections</li>
+            <li><strong>Easy to Navigate:</strong> Anchor links to jump to sections</li>
+            <li><strong>Feedback Messages:</strong> Success, Error, Warning, Info messages shown clearly</li>
+            <li><strong>Accessible:</strong> Labels linked with for-id, fieldset-legend used (Mozilla Accessibility)</li>
+        </ul>
+
+        <h3>Live Feedback Example</h3>
+        <p><strong>✅ Success:</strong> Thank you! Your feedback has been submitted successfully.</p>
+        <p><strong>ℹ️ Info:</strong> Our team will reply within 24 hours.</p>
+    </section>
+
+</main>
+<hr>
+
+<footer id="contact">
+    <center>
+        <h3>Chitkara University - Student Portal</h3>
+        <p><strong>Address:</strong> Chandigarh-Patiala Rajpura,</p>
+        <p><strong>Email:</strong> xxx@chitkara.edu.in | <strong>Helpline:</strong> </p>
+        
+        <p>
+            <strong>Experiment No. 17-18 | CO3</strong><br>
+            Demonstration Method: Apple Human Interface Guidelines & Mozilla Accessibility<br>
+            Links:<br>
+            https://developer.apple.com/design/human-interface-guidelines/<br>
+            https://developer.mozilla.org/en-US/docs/Web/Accessibility
+        </p>
+
+        <h4>2026 Chitkara University </h4>
+        <h5>Designed for Academic Purpose - Web Technologies Lab</h5>
+        <h6>UI/UX: Intuitive, Consistent, Easy to Navigate | Accessibility Compliant</h6>
+    </center>
+</footer>
+
+</body>
+</html>

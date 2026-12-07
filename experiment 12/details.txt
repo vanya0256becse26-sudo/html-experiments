@@ -1,0 +1,16 @@
+Experiment 12: CSS Selectors and Specificity Demonstration
+Source File: 12th.html
+
+Aim:
+Build a Student Profile card demonstrating CSS selector types and CSS specificity hierarchy (Element vs Class vs ID selectors).
+
+Concepts & Tags Used:
+- Element selectors (body, h1, p, button)
+- Class selectors (.profile, .name, .highlight)
+- ID selectors (#studentID, #special)
+- Attribute selector (input[type="email"])
+- Descendant selector (.profile p)
+- Specificity override demonstration (<p id="special" class="highlight"> renders purple via ID selector over class and element rules)
+
+How to View:
+Open 12th.html in any web browser.

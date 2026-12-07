@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo Classes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            margin: 0;
+            padding: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #1e3a8a;
+        }
+
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            max-width: 400px;
+            margin: 30px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #ccc;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1e40af;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        input:focus {
+            outline: 2px solid #2563eb;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        li::marker {
+            color: #2563eb;
+        }
+
+        a:hover {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Classes & Elements</h1>
+
+    <div class="card">
+        <h2>Welcome to My Webpage</h2>
+
+        <p>
+            CSS pseudo-classes style elements in special states,
+            while pseudo-elements style specific parts of elements.
+        </p>
+
+        <input type="text" placeholder="Enter your name">
+        <br><br>
+
+        <button>Click Me</button>
+
+        <h3>Features</h3>
+        <ul>
+            <li>Hover Effects</li>
+            <li>Focus Effects</li>
+            <li>Before and After Elements</li>
+        </ul>
+
+        <a href="#">Learn More</a>
+    </div>
+
+</body>
+</html>

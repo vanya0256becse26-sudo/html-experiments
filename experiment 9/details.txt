@@ -1,0 +1,14 @@
+Experiment 9: Accessible & Intuitive Student Portal (UI/UX Principles)
+Source File: 9th.html
+
+Aim:
+Build an accessible student portal following UI/UX design principles (consistency, clear navigation, feedback messages, and accessible form labeling).
+
+Concepts & Tags Used:
+- Accessible forms using <fieldset>, <legend>, and explicit <label for="..."> linked to input id
+- Status/feedback messages (Success, Info, Warning, Error)
+- Consistent navigation (<nav>) and dashboard/courses tables
+- Input types: text, email, select, radio, textarea, checkbox, and button types (submit, reset, button)
+
+How to View:
+Open 9th.html in any web browser.

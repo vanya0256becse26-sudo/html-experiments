@@ -1,0 +1,15 @@
+Experiment 8: SEO-Friendly Online Course Webpage (Meta Tags & Favicon)
+Source File: 8th.html
+
+Aim:
+Create an online course webpage demonstrating HTML meta tags for SEO, Open Graph tags, favicon integration, semantic elements, and proper H1-H6 heading hierarchy.
+
+Concepts & Tags Used:
+- SEO meta tags: description, keywords, author, robots
+- Open Graph meta tags: og:title, og:description, og:type
+- Favicon using <link rel="icon"> (ICO + inline SVG data URI)
+- Semantic tags: <header>, <nav>, <main>, <section>, <article>, <aside>, <footer>
+- Proper heading hierarchy (<h1> through <h6>) and syllabus table
+
+How to View:
+Open 8th.html in any web browser.

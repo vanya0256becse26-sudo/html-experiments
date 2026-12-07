@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client-Server Architecture</title>
+</head>
+<body width="100%">
+<header>
+    <center>
+        <h1>CLIENT-SERVER ARCHITECTURE</h1>
+        <h2>Understanding HTTP Requests and Responses</h2>
+        <p>Web Technologies Practical</p>
+    </center>
+</header>
+<hr width="100%">
+<nav>
+    <center>
+        <a href="#intro">Introduction</a> |
+        <a href="#components">Components</a> |
+        <a href="#working">Working</a> |
+        <a href="#http">HTTP Protocol</a> |
+        <a href="#methods">HTTP Methods</a> |
+        <a href="#status">Status Codes</a> |
+        <a href="#conclusion">Conclusion</a>
+    </center>
+</nav>
+
+<hr width="100%">
+
+<main>
+
+<table width="100%" cellpadding="15">
+<tr>
+<td width="50%" valign="top">
+
+<section id="intro">
+    <h2>1. Introduction</h2>
+    <p>
+        Client-server architecture is a network model in which
+        two main components, called the client and server,
+        communicate with each other to exchange information
+        and provide services.
+    </p>
+    <p>
+        A client requests information or services, while a
+        server receives requests, processes them and sends
+        the required information back to the client.
+    </p>
+    <p>
+        This architecture is widely used in websites,
+        online banking, email services, social media
+        and e-commerce applications.
+    </p>
+</section>
+
+<hr>
+
+<section id="components">
+    <h2>2. Components of Client-Server Architecture</h2>
+
+    <h3>Client</h3>
+    <p>
+        A client is a computer or application that requests
+        information from a server. Examples include Google
+        Chrome, Firefox and mobile applications.
+    </p>
+
+    <h3>Server</h3>
+    <p>
+        A server receives requests, processes information
+        and sends responses to connected clients.
+    </p>
+
+    <h3>Database</h3>
+    <p>
+        A database stores information such as usernames,
+        passwords, products and other application data.
+    </p>
+
+    <h3>Network</h3>
+    <p>
+        A network connects the client and server and
+        allows them to exchange information.
+    </p>
+</section>
+
+<hr>
+
+<section id="types">
+    <h2>3. Types of Architecture</h2>
+
+    <h3>Two-Tier Architecture</h3>
+    <p>
+        Consists of a client and a server that communicate
+        directly with each other.
+    </p>
+
+    <h3>Three-Tier Architecture</h3>
+    <p>
+        Consists of presentation, application and
+        database layers.
+    </p>
+
+    <h3>Multi-Tier Architecture</h3>
+    <p>
+        Uses multiple layers to manage complex
+        applications and services.
+    </p>
+</section>
+
+<hr>
+
+<section id="methods">
+    <h2>4. HTTP Request Methods</h2>
+
+    <table border="1" width="100%" cellpadding="8">
+        <tr>
+            <th>Method</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>GET</td>
+            <td>Retrieves information from the server.</td>
+        </tr>
+        <tr>
+            <td>POST</td>
+            <td>Sends data to the server.</td>
+        </tr>
+        <tr>
+            <td>PUT</td>
+            <td>Creates or replaces a resource.</td>
+        </tr>
+        <tr>
+            <td>DELETE</td>
+            <td>Deletes a resource.</td>
+        </tr>
+        <tr>
+            <td>PATCH</td>
+            <td>Partially updates a resource.</td>
+        </tr>
+    </table>
+</section>
+
+</td>
+
+<td width="50%" valign="top">
+
+<section id="working">
+    <h2>5. Working of Client-Server Architecture</h2>
+
+    <p>
+        Client-server communication follows a
+        request-response mechanism.
+    </p>
+
+    <ol>
+        <li>Client sends a request to the server.</li>
+        <li>Server receives the request.</li>
+        <li>Server processes the request.</li>
+        <li>Server communicates with the database if required.</li>
+        <li>Server generates a response.</li>
+        <li>Response is sent back to the client.</li>
+        <li>Client displays the received information.</li>
+    </ol>
+
+    <h3>Real-Life Example</h3>
+    <p>
+        When a user opens a website, the browser sends
+        a request to the web server. The server processes
+        the request and returns the webpage.
+    </p>
+</section>
+
+<hr>
+
+<section id="http">
+    <h2>6. HTTP Protocol</h2>
+
+    <p>
+        HTTP stands for Hypertext Transfer Protocol.
+        It is an application-layer protocol used for
+        communication between web browsers and servers.
+    </p>
+
+    <h3>Features of HTTP</h3>
+    <ul>
+        <li>Follows the request-response model.</li>
+        <li>Transfers web resources.</li>
+        <li>Supports different request methods.</li>
+        <li>Is a stateless protocol.</li>
+    </ul>
+
+    <h3>HTTPS</h3>
+    <p>
+        HTTPS is the secure version of HTTP. It uses
+        TLS to encrypt communication between the
+        client and server.
+    </p>
+</section>
+
+<hr>
+
+<section id="status">
+    <h2>7. HTTP Response Status Codes</h2>
+
+    <table border="1" width="100%" cellpadding="8">
+        <tr>
+            <th>Code</th>
+            <th>Meaning</th>
+        </tr>
+        <tr>
+            <td>200</td>
+            <td>OK - Request successful.</td>
+        </tr>
+        <tr>
+            <td>201</td>
+            <td>Created - Resource created.</td>
+        </tr>
+        <tr>
+            <td>301</td>
+            <td>Moved Permanently.</td>
+        </tr>
+        <tr>
+            <td>400</td>
+            <td>Bad Request.</td>
+        </tr>
+        <tr>
+            <td>401</td>
+            <td>Unauthorized.</td>
+        </tr>
+        <tr>
+            <td>403</td>
+            <td>Forbidden.</td>
+        </tr>
+        <tr>
+            <td>404</td>
+            <td>Page Not Found.</td>
+        </tr>
+        <tr>
+            <td>500</td>
+            <td>Internal Server Error.</td>
+        </tr>
+    </table>
+</section>
+
+<hr>
+
+<section>
+    <h2>8. HTTP Request and Response</h2>
+
+    <h3>HTTP Request</h3>
+    <p>
+        An HTTP request is a message sent by the client
+        to the server to request a resource.
+    </p>
+
+    <pre>
+GET /index.html HTTP/1.1
+Host: www.example.com
+Accept: text/html
+    </pre>
+
+    <h3>HTTP Response</h3>
+    <p>
+        An HTTP response is a message returned by the
+        server after processing a request.
+    </p>
+
+    <pre>
+HTTP/1.1 200 OK
+Content-Type: text/html
+
+Welcome to the Website
+    </pre>
+</section>
+
+<hr>
+
+<section>
+    <h2>9. Browser Developer Tools</h2>
+
+    <p>
+        Developer Tools help developers inspect HTTP
+        communication between browsers and servers.
+    </p>
+
+    <ol>
+        <li>Open Google Chrome or Microsoft Edge.</li>
+        <li>Visit any website.</li>
+        <li>Press F12.</li>
+        <li>Select the Network tab.</li>
+        <li>Refresh the webpage.</li>
+        <li>Click any network request.</li>
+        <li>Observe Headers, Payload and Response.</li>
+    </ol>
+</section>
+
+<hr>
+
+
+<hr>
+
+<section>
+    <h2>11. Applications</h2>
+    <ul>
+        <li>Online Banking</li>
+        <li>E-Commerce Websites</li>
+        <li>Social Media Applications</li>
+        <li>Email Services</li>
+        <li>Online Education Platforms</li>
+        <li>Online Ticket Booking</li>
+    </ul>
+</section>
+
+</td>
+</tr>
+</table>
+
+<section id="conclusion">
+    <h2>12. Conclusion</h2>
+    <p>
+        Client-server architecture is an important part of
+        modern web development. It allows clients and servers
+        to exchange information through HTTP requests and
+        responses. Browser developer tools help developers
+        inspect network communication, understand HTTP headers,
+        identify status codes and troubleshoot website errors.
+    </p>
+</section>
+
+</main>
+
+<hr width="100%">
+
+<footer>
+    <center>
+        <h3>CLIENT-SERVER ARCHITECTURE</h3>
+        <p>Web Technologies Practical</p>
+        <p>© </p>
+    </center>
+</footer>
+
+</body>
+</html>

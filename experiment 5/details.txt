@@ -1,0 +1,15 @@
+Experiment 5: College Fest Webpage with Multimedia (Images, Audio, Video)
+Source File: 5th.html
+
+Aim:
+Create a college fest webpage featuring an image gallery with captions, embedded HTML5 audio and video players, and an event schedule table.
+
+Concepts & Tags Used:
+- <figure>, <img>, and <figcaption> for image gallery
+- HTML5 <audio controls> with <source type="audio/mpeg">
+- HTML5 <video controls> with <source type="video/mp4">
+- Schedule table (<table>) and unordered event highlights list (<ul>)
+- Internal CSS for centered layout and responsive media (max-width: 100%)
+
+How to View:
+Open 5th.html in any web browser (internet required for external Unsplash/media URLs).

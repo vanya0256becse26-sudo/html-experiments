@@ -1,0 +1,14 @@
+Experiment 19: Responsive Student Portal Using Bootstrap 5
+Source File: 19.html
+
+Aim:
+Create a full Student Portal webpage using Bootstrap 5 featuring a collapsible navbar, hero banner, 3-column info cards, and a styled contact form.
+
+Concepts & Tags Used:
+- Bootstrap 5.3.3 CDN (CSS & JS bundle)
+- Responsive collapsible navbar (.navbar, .navbar-expand-lg, .navbar-toggler, data-bs-toggle="collapse")
+- Grid cards (.row, .col-md-4, .card) for Profile, Courses, and Attendance
+- Bootstrap form styling (.form-label, .form-control, .btn)
+
+How to View:
+Open 19.html in any web browser (internet required for Bootstrap CDN).

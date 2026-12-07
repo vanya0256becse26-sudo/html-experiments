@@ -1,0 +1,14 @@
+Experiment 15: Responsive News Portal Using Relative Units & Media Queries
+Source File: 15.html
+
+Aim:
+Build a multi-breakpoint responsive Daily News Portal webpage using rem/vw/vh/% units, Flexbox, and CSS media queries.
+
+Concepts & Tags Used:
+- Relative CSS units: rem, vh, vw, %
+- Flexbox navigation bar and news card grid (.news-container)
+- Multi-breakpoint media queries: @media (max-width: 1024px) for tablets and @media (max-width: 600px) for mobile devices
+- Responsive navigation stacking (flex-direction: column on mobile)
+
+How to View:
+Open 15.html in any web browser (internet required for Unsplash news images).

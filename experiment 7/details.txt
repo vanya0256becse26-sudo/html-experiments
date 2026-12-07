@@ -1,0 +1,13 @@
+Experiment 7: Student Registration Form with HTML5 Validation
+Source File: 7th.html
+
+Aim:
+Design a multi-field student registration form using HTML5 built-in validation attributes and Flexbox row layouts.
+
+Concepts & Tags Used:
+- HTML5 validation attributes: required, minlength, maxlength, min, max, pattern="[6-9][0-9]{9}", type="email", type="date", type="number", accept
+- Form controls: text, email, tel, date, password, number, select, radio, checkbox, textarea, file, submit/reset buttons
+- Flexbox layout (.row, .inline, .btns) and box-sizing: border-box
+
+How to View:
+Open 7th.html in any web browser.

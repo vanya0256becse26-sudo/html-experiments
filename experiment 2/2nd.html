@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile - Vanya Chopra</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6fa;
+            margin: 0;
+            padding: 15px;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 25px 35px;
+            background-color: white;
+            text-align: center;
+        }
+        h1 {
+            color: darkblue;
+            margin: 5px 0;
+        }
+        h2 {
+            color: #245580;
+            font-size: 18px;
+            margin: 10px 0 5px;
+        }
+        p {
+            font-size: 14px;
+            line-height: 1.4;
+            margin: 5px 0;
+        }
+        .profile {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin: 12px 0;
+        }
+        /* PHOTO PEHLE JAISI */
+        img {
+            width: 130px;
+            border-radius: 5px;
+        }
+        .details {
+            text-align: left;
+        }
+    
+        .info {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px 20px;
+            text-align: left;
+        }
+        .info section {
+            padding: 5px;
+        }
+        .info ul {
+            padding-left: 18px;
+            margin: 5px 0;
+            font-size: 14px;
+        }
+        .info li {
+            margin-bottom: 4px;
+        }
+        .full-width {
+            grid-column: 1 / -1;
+        }
+        a {
+            color: blue;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #ccc;
+            margin: 10px 0;
+        }
+        @media (max-width: 900px) {
+            .info {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 550px) {
+            .info {
+                grid-template-columns: 1fr;
+            }
+            .profile {
+                gap: 12px;
+            }
+            img {
+                width: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Welcome to My Personal Profile</h1>
+    <p><i>A little introduction about myself — my journey, my dreams and my interests</i></p>
+
+    <hr>
+
+    <div class="profile">
+        <img src="https://pictureurl.com/api/storage/file?key=u%2Fanon%2F43df7b50-eb13-4847-b3c8-6a124c5916ea-vanya_photo.jpeg" alt="Photo of Vanya Chopra">
+        <div class="details">
+            <h2>Vanya Chopra</h2>
+            <p><b>Profession:</b> Student</p>
+            <p><b>College:</b> Chitkara University</p>
+            <p><b>Field:</b> Computer Science & Engineering</p>
+            <p><b>Location:</b> Punjab, India</p>
+            <p><b>Email:</b> vanya2219@chitkara.edu.in</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="info">
+
+        <section>
+            <h2>About Me</h2>
+            <p>Hi! I'm Vanya Chopra. I am a Computer Science student who loves learning new technologies, building websites and exploring creative ideas.</p>
+            <p>I believe in learning by doing. I like to take small ideas and turn them into real projects.</p>
+        </section>
+
+        <section>
+            <h2>My Education</h2>
+            <p><b>B.Tech - Computer Science</b><br>Chitkara University</p>
+            <ul>
+                <li>HTML5, CSS, JavaScript</li>
+                <li>C, C++ & Python</li>
+                <li>Data Structures, DBMS & Web Development</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML, CSS, Basic JavaScript, Python</li>
+                <li>VS Code, GitHub, Canva, MS Office</li>
+                <li>Communication, Teamwork</li>
+                <li>Problem-solving, Creative Thinking</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>My Projects</h2>
+            <p><b>1. Personal Profile Website</b><br>Responsive portfolio made with HTML & CSS.</p>
+            <p><b>2. Student Result Calculator</b><br>Tool to calculate marks, percentage and CGPA.</p>
+            <p><b>3. To-Do List App</b><br>Mini project to manage daily tasks and goals.</p>
+        </section>
+
+        <section>
+            <h2>My Achievements</h2>
+            <ul>
+                <li>Completed HTML & CSS course</li>
+                <li>Made 3+ mini web projects in college</li>
+                <li>Participant in workshops & hackathons</li>
+                <li>Consistent performer in academics</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Languages I Know</h2>
+            <ul>
+                <li>English - Fluent</li>
+                <li>Hindi - Fluent</li>
+                <li>Punjabi - Native</li>
+            </ul>
+            <p><b>Currently Learning:</b> JavaScript & Python</p>
+        </section>
+
+        <section>
+            <h2>My Hobbies</h2>
+            <ul>
+                <li>Reading books & novels</li>
+                <li>Travelling to new places</li>
+                <li>Listening to music</li>
+                <li>Playing sports & badminton</li>
+                <li>Photography</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>My Strengths</h2>
+            <p>I am hardworking, dedicated, creative and eager to learn new things. I never give up easily and I always try to complete my work on time.</p>
+        </section>
+
+        <section>
+            <h2>My Daily Routine</h2>
+            <ul>
+                <li><b>Morning:</b> College, classes & notes</li>
+                <li><b>Afternoon:</b> Coding & assignments</li>
+                <li><b>Evening:</b> Revision, projects & hobbies</li>
+                <li><b>Night:</b> Reading & planning next day</li>
+            </ul>
+        </section>
+
+        <section class="full-width">
+            <h2>My Career Goals</h2>
+            <p>My short-term goal is to become strong in Web Development and Data Structures. I want to do internships and build real projects.</p>
+            <p>My long-term goal is to become a skilled Computer Science professional and develop useful applications that help people in daily life.</p>
+        </section>
+
+        <section>
+            <h2>My Favourite Books & Movies</h2>
+            <p><b>Books:</b> Atomic Habits, The Alchemist, Ikigai</p>
+            <p><b>Movies:</b> 3 Idiots, Interstellar, Yeh Jawaani Hai Deewani</p>
+            <p><b>Music:</b> Arijit Singh, AP Dhillon, Soft Lo-fi</p>
+        </section>
+
+        <section>
+            <h2>Contact Me</h2>
+            <p><a href="mailto:vanya2219@chitkara.edu.in">Send me an email</a></p>
+            <p><a href="https://www.linkedin.com" target="_blank">Connect on LinkedIn</a></p>
+            <p><a href="https://github.com" target="_blank">View My GitHub</a></p>
+            <p><a href="https://www.google.com" target="_blank">Search on Google</a></p>
+        </section>
+
+        <section>
+            <h2>My Favourite Quote</h2>
+            <p><i>"The future depends on what you do today."</i></p>
+            <p><i>"Don't wait for opportunity, create it."</i></p>
+        </section>
+
+    </div>
+
+    <hr>
+
+    <p>© 2026 Vanya Chopra | My Personal Profile</p>
+
+</div>
+</body>
+</html>

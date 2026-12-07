@@ -1,0 +1,13 @@
+Experiment 14: Responsive Food Menu Webpage
+Source File: 14.html
+
+Aim:
+Create a responsive food menu webpage displaying food cards with images, descriptions, prices, and order buttons across desktop and mobile screens.
+
+Concepts & Tags Used:
+- Flexbox grid (.food-container with flex: 1 1 250px, align-items: stretch)
+- Mobile responsiveness via @media (max-width: 600px) switching flex-direction to column
+- Card styling with overflow: hidden, box-shadow, object-fit: cover, and button:hover
+
+How to View:
+Open 14.html in any web browser (internet required for Unsplash food images).

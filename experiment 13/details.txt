@@ -1,0 +1,15 @@
+Experiment 13: Product and Service Cards Using Flexbox & CSS Box Model
+Source File: 13.html
+
+Aim:
+Design responsive product and service cards with images, ratings, discounted pricing, and hoverable action buttons using CSS Flexbox.
+
+Concepts & Tags Used:
+- Universal box-sizing: border-box
+- Flexbox container (display: flex, flex-wrap: wrap, justify-content: center, gap)
+- Card layout (.card with flex-direction: column, border-radius, box-shadow)
+- Image fitting (object-fit: cover)
+- Text decoration (line-through for old price) and :hover state on buttons
+
+How to View:
+Open 13.html in any web browser (internet required for Unsplash images).

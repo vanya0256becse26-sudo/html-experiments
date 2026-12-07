@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product and Service Cards</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #222;
+        }
+        p.sub {
+            text-align: center;
+            color: #555;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 30px auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        
+        .card {
+            width: 300px;
+            /* height fixed hata di - ab content ke hisab se badhega */
+            height: auto;
+            background-color: white;
+            border: 2px solid #ddd;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px #ccc;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card img {
+            width: 100%;
+            height: 170px;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            color: #243b6b;
+            margin: 15px 0 8px 0;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.5;
+            flex-grow: 1;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: green;
+        }
+        .old-price {
+            font-size: 15px;
+            color: #999;
+            text-decoration: line-through;
+            font-weight: normal;
+        }
+        .rating {
+            color: orange;
+            margin: 5px 0;
+        }
+
+        button {
+            background-color: #243b6b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #4169a1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products & Services</h1>
+    <p class="sub">Best Quality Products at Best Price | Free Delivery | 1 Year Warranty</p>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30a?w=500"
+                 alt="Headphones">
+
+            <h2>Headphones</h2>
+            <p class="rating">⭐⭐⭐⭐⭐ (4.8)</p>
+            <p>High-quality wireless headphones with clear sound and noise cancellation.</p>
+
+            <p class="price">₹1,999 <span class="old-price">₹3,999</span></p>
+
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                 alt="Smart Watch">
+
+            <h2>Smart Watch</h2>
+            <p class="rating">⭐⭐⭐⭐ (4.5)</p>
+            <p>Smart watch with fitness tracking, heart rate monitoring and notifications.</p>
+
+            <p class="price">₹2,499 <span class="old-price">₹4,999</span></p>
+
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500"
+                 alt="Web Development">
+
+            <h2>Web Development</h2>
+            <p class="rating">⭐⭐⭐⭐⭐ (5.0)</p>
+            <p>Professional website development services for businesses and individuals.</p>
+
+            <p class="price">₹4,999 <span class="old-price">₹9,999</span></p>
+
+            <button>Book Now</button>
+        </div>
+
+    </div>
+
+    <p style="text-align:center; color:#777;">2026 Our Products & Services | Chitkara University Project</p>
+
+</body>
+</html>

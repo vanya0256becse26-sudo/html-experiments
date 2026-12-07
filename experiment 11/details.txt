@@ -1,0 +1,15 @@
+Experiment 11: Inline, Internal, and External CSS Styling
+Source File: 11th.html
+
+Aim:
+Create a Student Information Portal demonstrating the three ways to apply CSS (Inline, Internal, and External), CSS selectors, colors, units, and typography.
+
+Concepts & Tags Used:
+- Inline CSS (style="..." on <h2>, <p>, <button>)
+- Internal CSS (<style> block in <head>)
+- External CSS link (<link rel="stylesheet" href="style.css">)
+- CSS Selectors: Element (h1, p, button), Class (.info, .highlight, .student-card), ID (#student), Descendant (.student-card p)
+- Units (px, %, em) and text styling (text-transform, text-decoration, line-height)
+
+How to View:
+Open 11th.html in any web browser.

@@ -1,0 +1,13 @@
+Experiment 3: Computer Science Department Webpage
+Source File: 3rd.html
+
+Aim:
+Build a semantic HTML5 webpage for the Department of Computer Science with navigation, course articles, announcements sidebar, and contact details.
+
+Concepts & Tags Used:
+- Semantic HTML5 tags: <header>, <nav>, <main>, <section>, <article>, <aside>, <footer>
+- Internal CSS styling (background colors, max-width centering, typography)
+- Section anchor navigation (#home, #about, #courses, #contact)
+
+How to View:
+Open 3rd.html in any web browser.

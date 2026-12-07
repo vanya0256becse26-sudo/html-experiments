@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Styling with CSS | Exp 21-22</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+<style>
+    h1{
+        color: navy;
+        text-align: center;
+        font-size: 36px;
+    }
+    .info{
+        color: darkgreen;
+        font-size: 18px;
+        font-family: Arial;
+    }
+    #student{
+        background-color: lightyellow;
+        padding: 20px;
+        border-radius: 12px;
+        text-align: center;
+    }
+    .student-card p{
+        line-height: 1.8;
+    }
+    .highlight{
+        color: red;
+        font-weight: bold;
+        text-decoration: underline;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <h1>Student Information Portal</h1>
+    <p style="text-align:center; color:#555;">Chitkara University, Rajpura, Punjab | Session 2026</p>
+
+    <!-- Inline CSS used here -->
+    <h2 style="color: purple; text-align: center;">Student Profile</h2>
+
+    <div class="student-card" id="student">
+        <p class="info"><b>Name:</b> Vanya Chopra</p>
+        <p class="info"><b>Roll No:</b> 2610990256</p>
+        <p class="info"><b>Course:</b> B.E. CSE - AI / ML</p>
+        <p class="info"><b>Semester:</b> 1st Semester</p>
+        <p class="info"><b>Email:</b> vanya.chopra@chitkara.edu.in</p>
+        <p class="info"><b>University:</b> Chitkara University</p>
+
+        <p class="highlight">Welcome to the Student Information Portal!</p>
+
+        <button style="background-color: navy; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">
+            View Profile
+        </button>
+    </div>
+
+    <div class="box">
+        <h2>Types of Selectors Used</h2>
+        <ul>
+            <li><b>Element Selector:</b> h1, p, button</li>
+            <li><b>Class Selector:</b> .info, .highlight, .student-card</li>
+            <li><b>ID Selector:</b> #student</li>
+            <li><b>Descendant Selector:</b> .student-card p</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>Colors, Units and Typography</h2>
+        <p><b>Colors:</b> Named colors (navy, red), Hex code (#333), RGB used in style.css</p>
+        <p><b>Units:</b> px (36px, 18px), % (100% width), em used for spacing</p>
+        <p class="typography">Typography Example: This text uses Georgia font, 1.7 line height, letter spacing and text alignment.</p>
+        <p style="text-transform: uppercase;">Text Styling: Uppercase Example</p>
+        <p style="text-transform: capitalize;">Text Styling: Capitalize Example</p>
+    </div>
+
+    <h2 class="footer-heading">About This Page</h2>
+    <p class="description">
+        This webpage demonstrates <b>Inline CSS, Internal CSS and External CSS</b> with different
+        selectors, colors, units, typography and basic text styling.
+        <br><br>
+        <b>1. Inline CSS:</b> Style written directly inside the tag - like the purple heading and the navy button.
+        <br>
+        <b>2. Internal CSS:</b> Style written inside the &lt;style&gt; tag in the head section - like h1 color and .info style.
+        <br>
+        <b>3. External CSS:</b> Style written in a separate style.css file - like body background and main-container width.
+    </p>
+
+    <footer>
+        <p>2026 Student Information Portal | Chitkara University, Rajpura</p>
+    </footer>
+
+</div>
+
+</body>
+</html>

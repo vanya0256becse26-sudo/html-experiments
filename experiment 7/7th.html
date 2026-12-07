@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara University - Registration with Validation | Exp 13-14 | CO2</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+}
+.card{
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+}
+.header{
+    text-align: center;
+}
+.form-wrap{
+    text-align: left;
+    max-width: 700px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.row div{
+    flex: 1;
+}
+label{
+    display: block;
+    margin: 12px 0 4px 0;
+    font-weight: bold;
+}
+label i{ color: red; }
+input, select, textarea{
+    width: 100%;
+    padding: 9px;
+    box-sizing: border-box;
+}
+.inline{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.inline label{
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.inline input{
+    width: auto;
+}
+.btns{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.btns button{
+    padding: 10px 25px;
+    cursor: pointer;
+}
+footer{
+    text-align: center;
+    margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <h1>CHITKARA UNIVERSITY</h1>
+        <p>Student Registration Form | Chitkara University, Rajpura, Punjab</p>
+        
+    </div>
+
+    <div class="form-wrap">
+        <form>
+
+            <div class="row">
+                <div>
+                    <label>Full Name <i>*</i></label>
+                    <input type="text" name="name" placeholder= minlength="3" maxlength="30">
+                </div>
+                <div>
+                    <label>Roll Number <i>*</i></label>
+                    <input type="text" name="rollno"required minlength="5" maxlength="12">
+                </div>
+            </div>
+
+            <label>Email ID <i>*</i></label>
+            <input type="email" name="email"  vanya@gmail.com" required>
+
+            <div class="row">
+                <div>
+                    <label>Phone <i>*</i></label>
+                    <input type="tel" name="phone" required pattern="[6-9][0-9]{9}" minlength="10" maxlength="10">
+                </div>
+                <div>
+                    <label>Date of Birth <i>*</i></label>
+                    <input type="date" name="dob" required>
+                </div>
+            </div>
+
+            <label>Create Password <i>*</i></label>
+            <input type="password" name="pass" placeholder="Min 8 Characters" required minlength="8" maxlength="16">
+
+            <label>Confirm Password <i>*</i></label>
+            <input type="password" name="cpass" placeholder="" required minlength="8" maxlength="16">
+
+            <div class="row">
+                <div>
+                    <label>Age <i>*</i></label>
+                    <input type="number" name="age" placeholder=" 18" min="16" max="30" required>
+                </div>
+                <div>
+                    <label>Blood Group</label>
+                    <select>
+                        <option value="">-- Select --</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                    </select>
+                </div>
+            </div>
+
+            <label>Gender <i>*</i></label>
+            <div class="inline">
+                <label><input type="radio" name="gender" required> Male</label>
+                <label><input type="radio" name="gender" required> Female</label>
+                <label><input type="radio" name="gender" required> Other</label>
+            </div>
+
+            <div class="row">
+                <div>
+                    <label>Course <i>*</i></label>
+                    <select required>
+                        <option value="">-- Select Course --</option>
+                        <option>B.E. CSE</option>
+                        <option>CSE AI/ML</option>
+                        <option>BCA</option>
+                        <option>ECE</option>
+                        <option>BBA</option>
+                        <option>B.Pharm</option>
+                        <option>B.Des</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Semester <i>*</i></label>
+                    <select required>
+                        <option value="">-- Select Semester --</option>
+                        <option>1st Sem (Fresher)</option>
+                        <option>2nd Sem</option>
+                        <option>3rd Sem</option>
+                        <option>4th Sem</option>
+                        <option>5th Sem</option>
+                        <option>6th Sem</option>
+                        <option>7th Sem</option>
+                        <option>8th Sem</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="row">
+                <div>
+                    <label>12th Percentage <i>*</i></label>
+                    <input type="number" name="percent" placeholder="E 85" min="33" max="100" required>
+                </div>
+                <div>
+                    <label>12th School Name</label>
+                    <input type="text" name="school" placeholder="">
+                </div>
+            </div>
+
+            <label>Technical Skills</label>
+            <div class="inline">
+                <label><input type="checkbox"> C</label>
+                <label><input type="checkbox"> C++</label>
+                <label><input type="checkbox"> HTML</label>
+                <label><input type="checkbox"> CSS</label>
+                <label><input type="checkbox"> Python</label>
+                <label><input type="checkbox"> Java</label>
+                <label><input type="checkbox"> JavaScript</label>
+            </div>
+
+            <label>Hostel Required?</label>
+            <div class="inline">
+                <label><input type="radio" name="hostel"> Yes, Hostel Chahiye</label>
+                <label><input type="radio" name="hostel"> No, Day Scholar</label>
+            </div>
+
+            <label>Full Address <i>*</i></label>
+            <textarea rows="3" ></textarea>
+
+            <label>About Yourself <i>*</i></label>
+            <textarea rows="3" ></textarea>
+
+            <label>Why Chitkara?</label>
+            <textarea rows="2" placeholder="></textarea>
+
+            <label>Upload Photo <i>*</i></label>
+            <input type="file" accept="image/*" required>
+
+            <label>Upload 12th Marksheet</label>
+            <input type="file" accept=".pdf,.jpg,.png">
+
+            <label>Declaration <i>*</i></label>
+            <div class="inline" style="justify-content:flex-start;">
+                <label><input type="checkbox" required> </label>
+            </div>
+
+            <div class="btns">
+                <button type="submit" class="reg">Register Now</button>
+                <button type="reset" class="res">Reset</button>
+            </div>
+
+        </form>
+    </div>
+
+    <footer>
+        <p>2026 Chitkara University | Rajpura, Punjab | Website: www.chitkara.edu.in</p>
+    </footer>
+</div>
+
+</body>
+</html>

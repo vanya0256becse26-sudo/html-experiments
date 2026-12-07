@@ -1,0 +1,14 @@
+Experiment 6: Student Admission Form
+Source File: 6th.html
+
+Aim:
+Build a student admission/registration HTML form using various input controls, dropdowns, file uploads, and submit/reset buttons.
+
+Concepts & Tags Used:
+- <form> with <label>, <input>, <select>, and <textarea>
+- Input types: text, email, tel, radio, number, file, password, submit, reset
+- Required attribute validation (required)
+- Semantic structure (<header>, <nav>, <main>, <section>, <footer>)
+
+How to View:
+Open 6th.html in any web browser.

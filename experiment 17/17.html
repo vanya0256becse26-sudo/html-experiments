@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            text-align: center;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px;
+        }
+
+        h1 {
+            animation: slide 2s ease;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #bbb;
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-12px) scale(1.05);
+            box-shadow: 0 10px 20px #999;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: rotate(5deg) scale(1.1);
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            margin-top: 15px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        button:hover {
+            background: #1e40af;
+            transform: scale(1.1);
+        }
+
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background: #f97316;
+            margin: 30px auto;
+            border-radius: 15px;
+            animation: move 3s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-100px) rotate(0deg);
+            }
+            to {
+                transform: translateX(100px) rotate(360deg);
+            }
+        }
+
+        @keyframes slide {
+            from {
+                opacity: 0;
+                transform: translateY(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CSS Transform & Animation</h1>
+        <p>Explore Modern CSS Effects</p>
+    </header>
+
+    <h2 style="margin-top:30px;">Our Gallery</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1015/400/300"
+                 alt="Mountain landscape">
+            <h3>Nature</h3>
+            <p>Beautiful natural scenery.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1011/400/300"
+                 alt="Mountain lake">
+            <h3>Adventure</h3>
+            <p>Discover amazing places.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/id/1018/400/300"
+                 alt="Beautiful landscape">
+            <h3>Photography</h3>
+            <p>Capture beautiful moments.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+    <h2>Keyframe Animation</h2>
+
+    <div class="animated-box"></div>
+
+    <footer>
+        <p>© 2026 CSS Animation Website</p>
+    </footer>
+
+</body>
+</html>

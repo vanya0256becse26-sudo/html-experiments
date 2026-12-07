@@ -1,0 +1,15 @@
+Experiment 2: Personal Profile Webpage
+Source File: 2nd.html
+
+Aim:
+Design a responsive personal profile webpage with profile photo, personal details, education, skills, projects, and contact links using HTML5 and internal CSS.
+
+Concepts & Tags Used:
+- Responsive layout with CSS Flexbox (.profile) and CSS Grid (.info)
+- Media queries (@media (max-width: 900px) and (max-width: 550px))
+- Image embedding (<img> with alt attribute and border-radius)
+- Unordered lists (<ul>) and section organization (<section>)
+- External links (target="_blank") and mailto link (mailto:)
+
+How to View:
+Open 2nd.html in any web browser.

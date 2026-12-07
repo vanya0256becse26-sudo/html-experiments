@@ -1,0 +1,15 @@
+Experiment 4: Course Information Webpage (Lists, Nested Lists & Tables)
+Source File: 4th.html
+
+Aim:
+Create a course information webpage demonstrating ordered lists, unordered lists, nested lists, HTML tables, and external links.
+
+Concepts & Tags Used:
+- Ordered lists (<ol>) and unordered lists (<ul>)
+- Nested lists (year-wise BCA subjects inside <ul> / <ol>)
+- HTML table (<table border="1">) with border-collapse for course duration, eligibility, and fees
+- Anchor links (internal #home and external target="_blank" links to MDN & W3Schools)
+- Semantic sections: <header>, <nav>, <section>, <footer>
+
+How to View:
+Open 4th.html in any web browser.

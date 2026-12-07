@@ -1,0 +1,13 @@
+Experiment 16: CSS Pseudo-Classes and Pseudo-Elements
+Source File: 16.html
+
+Aim:
+Demonstrate interactive CSS pseudo-classes (:hover, :active, :focus) and CSS pseudo-elements (::before, ::after, ::first-letter, ::marker).
+
+Concepts & Tags Used:
+- Pseudo-elements: h1::before, h1::after (with content property), p::first-letter, li::marker
+- Pseudo-classes: button:hover, button:active (transform: scale(0.95)), input:focus (outline), a:hover
+- Centered card layout with box-shadow
+
+How to View:
+Open 16.html in any web browser.

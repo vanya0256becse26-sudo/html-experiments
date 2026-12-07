@@ -1,0 +1,13 @@
+Experiment 18: Responsive Grid Layout Using Bootstrap 5
+Source File: 18.html
+
+Aim:
+Build a responsive services webpage using the Bootstrap 5 grid system, cards, utility classes, and buttons.
+
+Concepts & Tags Used:
+- Bootstrap 5.3.3 CDN (CSS & JS bundle)
+- Grid system: .container, .row, .col-md-4, .col-12, .g-4
+- Bootstrap components & utilities: .card, .shadow, .h-100, .btn, .bg-primary, .bg-dark, .text-center, spacing utilities (my-5, p-4, mb-4)
+
+How to View:
+Open 18.html in any web browser (internet required for Bootstrap CDN).

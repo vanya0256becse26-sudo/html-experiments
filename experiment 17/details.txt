@@ -1,0 +1,13 @@
+Experiment 17: CSS Transitions, Transforms & Keyframe Animations
+Source File: 17.html
+
+Aim:
+Create an interactive gallery webpage demonstrating CSS transitions, 2D transforms (translateY, rotate, scale), and @keyframes animations.
+
+Concepts & Tags Used:
+- CSS transitions (transition: transform 0.4s, box-shadow 0.4s)
+- CSS 2D transforms on :hover (translateY(-12px) scale(1.05), rotate(5deg) scale(1.1))
+- @keyframes animations: slide (header h1 entrance) and move (infinite alternate translating and 360deg rotating box)
+
+How to View:
+Open 17.html in any web browser (internet required for Picsum photos).

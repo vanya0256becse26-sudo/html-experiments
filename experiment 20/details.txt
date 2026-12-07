@@ -1,0 +1,14 @@
+Experiment 20: Responsive College Website
+Source File: 20.html
+
+Aim:
+Build a clean multi-section college website using semantic HTML5, card layout styling, navigation hover effects, and a mobile media query.
+
+Concepts & Tags Used:
+- CSS reset (* { margin: 0; padding: 0; box-sizing: border-box; })
+- Semantic sections (<header>, <nav>, <section class="card">, <footer>)
+- Navigation hover effect (nav a:hover { color: yellow; })
+- Responsive mobile menu stacking via @media (max-width: 600px)
+
+How to View:
+Open 20.html in any web browser.

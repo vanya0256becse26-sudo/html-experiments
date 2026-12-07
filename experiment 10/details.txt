@@ -1,0 +1,14 @@
+Experiment 10: Chitkara University Information Webpage
+Source File: 10th.html
+
+Aim:
+Create a university information webpage with header branding, campus images, card-like content boxes, course list, and contact section.
+
+Concepts & Tags Used:
+- Internal CSS box styling (.box with border, margin, padding)
+- Header, footer, and navigation styling
+- Embedded images (<img>) with alt text and inline border styling
+- Unordered list (<ul>) and external official website link
+
+How to View:
+Open 10th.html in any web browser.
