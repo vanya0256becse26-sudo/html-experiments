@@ -1,0 +1,19 @@
+Experiment - 21
+College Event Website
+
+AIM:
+To design and develop a responsive College Event Website using HTML and CSS.
+
+OBJECTIVE:
+To create a user-friendly and attractive website for college events that displays
+upcoming events like Music Festival, Tech Fest and Photography in the form of cards.
+The website should have a header, navigation bar, hero section, events section and
+footer, and it should work properly on desktop, tablet and mobile screens.
+
+LEARNING OUTCOME:
+After completing this experiment, we will be able to:
+1. Use HTML to create the structure of a webpage.
+2. Use CSS to design and style the webpage.
+3. Use CSS Grid and Flexbox for layout.
+4. Use Media Queries to make the website responsive.
+5. Create cards, buttons, navigation bar and footer for a real website.
