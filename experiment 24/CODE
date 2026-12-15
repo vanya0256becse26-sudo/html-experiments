@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Connect</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8fafc;
+        }
+
+        .navbar {
+            background: #172554;
+        }
+
+        .navbar-brand {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(
+                120deg,
+                #172554,
+                #2563eb
+            );
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin: 20px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #172554;
+            font-weight: bold;
+            margin-bottom: 35px;
+        }
+
+        .about {
+            padding: 60px 0;
+        }
+
+        .course-card {
+            border: none;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px #bbb;
+        }
+
+        .course-card img {
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .courses {
+            padding: 60px 0;
+            background: #eaf1ff;
+        }
+
+        .registration {
+            padding: 60px 0;
+        }
+
+        .contact {
+            padding: 60px 0;
+            background: #eaf1ff;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .btn-custom {
+            background: #f97316;
+            color: white;
+            border: none;
+        }
+
+        .btn-custom:hover {
+            background: #ea580c;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+
+            .hero {
+                padding: 65px 15px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">College Connect</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#register">Register</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Home Section -->
+
+    <section class="hero" id="home">
+
+        <div class="container">
+
+            <h1>Welcome to College Connect</h1>
+
+            <p>
+                Building Knowledge, Skills and Bright Futures.
+            </p>
+
+            <a href="#courses" class="btn btn-custom btn-lg">
+                Explore Courses
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <div class="container">
+
+            <h2 class="section-title">About Our College</h2>
+
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+
+                    <img
+                    src="https://picsum.photos/id/1040/700/450"
+                    alt="College campus"
+                    class="img-fluid rounded shadow"
+                    loading="lazy">
+
+                </div>
+
+                <div class="col-md-6 mt-4 mt-md-0">
+
+                    <h3>Learn and Grow With Us</h3>
+
+                    <p>
+                        College Connect provides quality education,
+                        modern facilities and experienced faculty.
+                    </p>
+
+                    <p>
+                        Our goal is to develop students through
+                        practical learning and innovation.
+                    </p>
+
+                    <button class="btn btn-primary">
+                        Read More
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Courses Section -->
+
+    <section class="courses" id="courses">
+
+        <div class="container">
+
+            <h2 class="section-title">Our Popular Courses</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="card course-card h-100">
+
+                        <img
+                        src="https://picsum.photos/id/180/500/300"
+                        class="card-img-top"
+                        alt="Computer technology"
+                        loading="lazy">
+
+                        <div class="card-body text-center">
+
+                            <h4>B.Tech</h4>
+
+                            <p>
+                                Learn engineering and modern technology.
+                            </p>
+
+                            <button class="btn btn-primary">
+                                Learn More
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card course-card h-100">
+
+                        <img
+                        src="https://picsum.photos/id/20/500/300"
+                        class="card-img-top"
+                        alt="Books and education"
+                        loading="lazy">
+
+                        <div class="card-body text-center">
+
+                            <h4>BCA</h4>
+
+                            <p>
+                                Develop programming and computer skills.
+                            </p>
+
+                            <button class="btn btn-primary">
+                                Learn More
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card course-card h-100">
+
+                        <img
+                        src="https://picsum.photos/id/48/500/300"
+                        class="card-img-top"
+                        alt="Business learning"
+                        loading="lazy">
+
+                        <div class="card-body text-center">
+
+                            <h4>BBA</h4>
+
+                            <p>
+                                Learn management and business skills.
+                            </p>
+
+                            <button class="btn btn-primary">
+                                Learn More
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Registration Form -->
+
+    <section class="registration" id="register">
+
+        <div class="container">
+
+            <h2 class="section-title">Student Registration</h2>
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-7">
+
+                    <div class="card shadow border-0">
+
+                        <div class="card-body p-4">
+
+                            <form>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Full Name
+                                    </label>
+
+                                    <input type="text"
+                                    class="form-control"
+                                    placeholder="Enter your name"
+                                    required>
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Email Address
+                                    </label>
+
+                                    <input type="email"
+                                    class="form-control"
+                                    placeholder="Enter your email"
+                                    required>
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Select Course
+                                    </label>
+
+                                    <select class="form-select" required>
+
+                                        <option value="">
+                                            Choose Course
+                                        </option>
+
+                                        <option>B.Tech</option>
+
+                                        <option>BCA</option>
+
+                                        <option>BBA</option>
+
+                                    </select>
+
+                                </div>
+
+                                <div class="mb-3">
+
+                                    <label class="form-label">
+                                        Phone Number
+                                    </label>
+
+                                    <input type="tel"
+                                    class="form-control"
+                                    placeholder="Enter phone number"
+                                    required>
+
+                                </div>
+
+                                <button type="submit"
+                                class="btn btn-primary w-100">
+
+                                    Register Now
+
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <h2 class="section-title">Contact Us</h2>
+
+            <div class="row text-center">
+
+                <div class="col-md-4 mb-3">
+
+                    <h4>Address</h4>
+
+                    <p>College Road, India</p>
+
+                </div>
+
+                <div class="col-md-4 mb-3">
+
+                    <h4>Email</h4>
+
+                    <p>info@collegeconnect.com</p>
+
+                </div>
+
+                <div class="col-md-4 mb-3">
+
+                    <h4>Phone</h4>
+
+                    <p>+91 9876543210</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h4>College Connect</h4>
+
+        <p>Education for a Better Future</p>
+
+        <p>© 2026 College Connect. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
