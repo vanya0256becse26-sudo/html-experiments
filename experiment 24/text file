@@ -1,0 +1,23 @@
+Experiment - 24
+College Connect Website using Bootstrap
+
+AIM:
+To design and develop a responsive College Connect Website using HTML, CSS, Bootstrap and JavaScript.
+
+OBJECTIVE:
+To create a modern and fully responsive college website with navigation bar, hero section,
+about section, courses section, student registration form and contact section. The website
+should use Bootstrap components for layout and JavaScript for form validation and submission message.
+
+LEARNING OUTCOME:
+After completing this experiment, we will be able to:
+1. Use Bootstrap 5 for responsive layout, navbar, cards, forms and buttons.
+2. Use HTML and CSS to design hero section, about and courses sections.
+3. Create a student registration form with name, email, course and phone number fields.
+4. Use JavaScript to handle form submission and display a success message.
+5. Make a website fully responsive for desktop, tablet and mobile devices.
+
+CONCLUSION:
+In this experiment, we successfully created a College Connect Website using Bootstrap and JavaScript.
+The website is attractive, user-friendly, responsive and allows students to view courses and
+register online with a confirmation message.
